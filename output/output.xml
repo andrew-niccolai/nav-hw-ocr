@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WCS_Data>
+  <Movement>
+    <index>0</index>
+    <NO._OF_TRIPS>1</NO._OF_TRIPS>
+    <NAME>Vessel 1</NAME>
+    <USCG_NO.>12746</USCG_NO.>
+    <VES._TYPE>T</VES._TYPE>
+    <PORT_NAME>Pittsburgh</PORT_NAME>
+    <DOCK_NAME>MR2E</DOCK_NAME>
+    <RIVER_MILE>OH 4 L</RIVER_MILE>
+    <R_B_2>81</R_B_2>
+    <MO_DY_YR>75.0</MO_DY_YR>
+    <PORT_NAME.1>Dickerson</PORT_NAME.1>
+    <DOCK_NAME.1>Schenley</DOCK_NAME.1>
+    <RIVER_MILE.1>Air</RIVER_MILE.1>
+    <R_B_2.1>30 P</R_B_2.1>
+    <MO_DY_YR.1>L</MO_DY_YR.1>
+    <QUANTITY>23.0</QUANTITY>
+    <COMMODITY>coal</COMMODITY>
+    <TONS>1600.0</TONS>
+    <ALT_WW_S>3.0</ALT_WW_S>
+  </Movement>
+  <Movement>
+    <index>1</index>
+    <NO._OF_TRIPS>3</NO._OF_TRIPS>
+    <NAME>"</NAME>
+    <USCG_NO.>"</USCG_NO.>
+    <VES._TYPE>"</VES._TYPE>
+    <PORT_NAME>Greer</PORT_NAME>
+    <DOCK_NAME>Mon</DOCK_NAME>
+    <RIVER_MILE>100 R</RIVER_MILE>
+    <R_B_2>100</R_B_2>
+    <MO_DY_YR/>
+    <PORT_NAME.1>"</PORT_NAME.1>
+    <DOCK_NAME.1>Schenley</DOCK_NAME.1>
+    <RIVER_MILE.1>OH</RIVER_MILE.1>
+    <R_B_2.1>5.1</R_B_2.1>
+    <MO_DY_YR.1>L</MO_DY_YR.1>
+    <QUANTITY/>
+    <COMMODITY/>
+    <TONS/>
+    <ALT_WW_S/>
+  </Movement>
+  <Movement>
+    <index>2</index>
+    <NO._OF_TRIPS>2</NO._OF_TRIPS>
+    <NAME>Vessel 2</NAME>
+    <USCG_NO.>12746</USCG_NO.>
+    <VES._TYPE>T</VES._TYPE>
+    <PORT_NAME>Huntington</PORT_NAME>
+    <DOCK_NAME>Greer</DOCK_NAME>
+    <RIVER_MILE>Mon 100 R</RIVER_MILE>
+    <R_B_2>100</R_B_2>
+    <MO_DY_YR>75.0</MO_DY_YR>
+    <PORT_NAME.1>Dickerson</PORT_NAME.1>
+    <DOCK_NAME.1>W. Penn</DOCK_NAME.1>
+    <RIVER_MILE.1>OH</RIVER_MILE.1>
+    <R_B_2.1>14.2</R_B_2.1>
+    <MO_DY_YR.1>L</MO_DY_YR.1>
+    <QUANTITY>71.0</QUANTITY>
+    <COMMODITY>25</COMMODITY>
+    <TONS>57.0</TONS>
+    <ALT_WW_S>3.0</ALT_WW_S>
+  </Movement>
+</WCS_Data>
